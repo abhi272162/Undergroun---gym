@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Underground Gym & Fitness | Gagar Garh, Sant Kabir Nagar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Underground Gym & Fitness, Gagar Garh, Dhanghta, Sant Kabir Nagar. Monthly membership ₹500. Modern machines, trainers, diet plans, AC space.">
+<meta name="theme-color" content="#050805">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash"><img src="icons/icon-192.png" alt=""><h1>UNDERGROUND</h1><p>GYM & FITNESS</p></div>
+
+<header class="top">
+  <a href="#home" class="brand"><img src="icons/icon-192.png" alt="Underground Gym logo"><span>UNDERGROUND<small>GYM & FITNESS</small></span></a>
+  <button id="menuBtn" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+<nav id="drawer" aria-label="All pages">
+  <a href="#home">Home</a><a href="#about">About Gym</a><a href="#plans">Membership Plans</a>
+  <a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a href="#join" class="cta">Join Now</a>
+</nav>
+<div id="scrim"></div>
+
+<main>
+<section data-page="home" class="page">
+  <div class="hero">
+    <span class="pill" id="status">Checking hours…</span>
+    <h2>FORGE YOUR<br><em>STRENGTH</em></h2>
+    <p>Premium training in Gagar Garh, Dhanghta. Modern machines, real trainers, zero excuses.</p>
+    <div class="row">
+      <a class="btn" href="#join">Join Now</a>
+      <a class="btn ghost" href="#plans">View Plans</a>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>₹500</b><span>per month</span></div>
+    <div><b>13 hrs</b><span>open daily</span></div>
+    <div><b>AC</b><span>full space</span></div>
+  </div>
+  <h3 class="h">Opening Hours</h3>
+  <div class="card hours">
+    <div><span>Morning</span><b>5:00 AM – 9:00 AM</b></div>
+    <div><span>Evening</span><b>3:00 PM – 10:00 PM</b></div>
+  </div>
+  <h3 class="h">Quick Links</h3>
+  <div class="grid2">
+    <a class="card link" href="#about">About Gym</a><a class="card link" href="#facilities">Facilities</a>
+    <a class="card link" href="#gallery">Gallery</a><a class="card link" href="#contact">Contact</a>
+  </div>
+</section>
+
+<section data-page="about" class="page">
+  <h2 class="title">About <em>Us</em></h2>
+  <div class="card">
+    <p><b>UNDERGROUND GYM & FITNESS</b> is a serious training space in Gagar Garh, Dhanghta, Sant Kabir Nagar, Uttar Pradesh, built for people who want real results.</p>
+    <p>Owned and run by <b>Golu</b> and <b>Shoib</b>, we combine modern and imported machines with certified trainers, personal training and diet plans, all in a clean, air-conditioned environment.</p>
+  </div>
+  <h3 class="h">Owners</h3>
+  <div class="grid2">
+    <div class="card center"><div class="avatar">G</div><b>Golu</b><span>Co-owner</span></div>
+    <div class="card center"><div class="avatar">S</div><b>Shoib</b><span>Co-owner</span></div>
+  </div>
+  <h3 class="h">Location</h3>
+  <div class="card"><p>Gagar Garh, Dhanghta,<br>Sant Kabir Nagar, Uttar Pradesh.</p><a class="btn small" data-map target="_blank" rel="noopener">Open in Google Maps</a></div>
+</section>
+
+<section data-page="plans" class="page">
+  <h2 class="title">Membership <em>Plans</em></h2>
+  <div class="card plan">
+    <h3>Monthly Membership</h3>
+    <div class="price">₹500<small>/month</small></div>
+    <ul><li>Full gym access</li><li>Cardio & strength zone</li><li>AC space & changing room</li></ul>
+    <a class="btn" href="#join" data-plan="Monthly Membership ₹500">Choose Monthly</a>
+  </div>
+  <div class="card plan gold">
+    <span class="ribbon">SPECIAL</span>
+    <h3>Golu Bhaiya – Mr. Purvanchal</h3>
+    <div class="price">₹2,999</div>
+    <p class="muted">Special package. Message us on WhatsApp to confirm exactly what it includes.</p>
+    <a class="btn" href="#join" data-plan="Golu Bhaiya – Mr. Purvanchal ₹2,999">Choose Special</a>
+  </div>
+</section>
+
+<section data-page="facilities" class="page">
+  <h2 class="title">Our <em>Facilities</em></h2>
+  <div class="fac" id="facList"></div>
+</section>
+
+<section data-page="gallery" class="page">
+  <h2 class="title">Photo <em>Gallery</em></h2>
+  <div class="gal" id="galList"></div>
+  <p class="muted center">Tap a photo to view it larger.</p>
+</section>
+
+<section data-page="contact" class="page">
+  <h2 class="title">Contact <em>Us</em></h2>
+  <div class="card">
+    <p><b>Address</b><br>Gagar Garh, Dhanghta, Sant Kabir Nagar, Uttar Pradesh</p>
+    <p><b>Phone / WhatsApp</b><br>7522816094</p>
+    <p><b>Hours</b><br>Morning 5 AM – 9 AM<br>Evening 3 PM – 10 PM</p>
+  </div>
+  <div class="stack">
+    <a class="btn wa" data-wa="Hello Underground Gym, I want to know more about membership.">WhatsApp Enquiry</a>
+    <a class="btn" href="tel:+917522816094">Call Now</a>
+    <a class="btn ghost" data-map target="_blank" rel="noopener">Google Maps Location</a>
+  </div>
+</section>
+
+<section data-page="join" class="page">
+  <h2 class="title">Join <em>Now</em></h2>
+  <form id="joinForm" class="card" novalidate>
+    <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+    <label>Phone number<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel-national" placeholder="10-digit mobile number"></label>
+    <label>Age<input name="age" type="number" min="12" max="80" inputmode="numeric" placeholder="Optional"></label>
+    <label>Plan<select name="plan"><option>Monthly Membership ₹500</option><option>Golu Bhaiya – Mr. Purvanchal ₹2,999</option></select></label>
+    <label>Preferred time<select name="time"><option>Morning (5–9 AM)</option><option>Evening (3–10 PM)</option></select></label>
+    <label>Goal<select name="goal"><option>General fitness</option><option>Muscle gain</option><option>Fat loss</option><option>Personal training</option><option>Diet plan</option></select></label>
+    <button class="btn wa" type="submit">Send Enquiry on WhatsApp</button>
+    <p class="muted center">This opens WhatsApp with your details filled in. Tap send there to reach us.</p>
+  </form>
+</section>
+</main>
+
+<nav class="tabs" aria-label="Main">
+  <a href="#home">Home</a><a href="#plans">Plans</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a href="#join">Join</a>
+</nav>
+
+<div id="lightbox"><img alt=""></div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
